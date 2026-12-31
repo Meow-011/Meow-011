@@ -1,106 +1,151 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&lines=Meow-011's+page+%5E._.%5E;No+Gods+Or+Kings%2C+Only+Man" alt="Meow-011's page. No Gods Or Kings, Only Man" />
-</p>
- 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Meow-011&color=a78bfa&style=for-the-badge" alt="Profile views" />
-</p>
- 
-<table align="center">
-<tr>
-<td width="260">
-<img src="https://github.com/Meow-011.png" width="240" alt="Meow-011" />
-</td>
-<td>
- 
-```text
-meow-011@github
-------------------------------------------
-🐾 Software developer
-🌱 Working on LOCKON EWAC and Syphra
-💫 Languages: Rust, TypeScript
-🧰 Desktop apps: Tauri, Svelte, React
-🔒 I make apps that need no account
-🌙 No Gods Or Kings, Only Man
-```
- 
-</td>
-</tr>
-</table>
- 
-<h2 align="center">⋆˚ Projects ˚⋆</h2>
- 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Meow-011/LOCKON-EWAC"><img src="https://raw.githubusercontent.com/Meow-011/LOCKON-EWAC/HEAD/img/for-readme/survey-live.png" alt="LOCKON EWAC showing a Wi-Fi survey on a map" /></a>
-<h3>📡 <a href="https://github.com/Meow-011/LOCKON-EWAC">LOCKON EWAC</a></h3>
-<p>Survey your own Wi-Fi and LAN, see what is exposed, and hand over a report that holds up.</p>
-<a href="https://github.com/Meow-011/LOCKON-EWAC/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/LOCKON-EWAC?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest LOCKON EWAC release" /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Meow-011/Syphra"><img src="https://raw.githubusercontent.com/Meow-011/Syphra/HEAD/img/for-readme/main.png" alt="Syphra with a video ready to download and its queue" /></a>
-<h3>🎞️ <a href="https://github.com/Meow-011/Syphra">Syphra</a></h3>
-<p>Paste a link, see exactly what you'll get, and save the video or audio you have the right to keep.</p>
-<a href="https://github.com/Meow-011/Syphra/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/Syphra?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest Syphra release" /></a>
-</td>
-</tr>
-</table>
- 
-<h2 align="center">⋆˚ When I code ˚⋆</h2>
- 
-<!-- commit-stats:start -->
-<table align="center">
-<tr>
-<td valign="top">
- 
-**I'm a night owl 🦉**
- 
-```text
-🌞 Morning     69  █░░░░░░░░░░░░░   8.2%
-🌆 Daytime    241  ████░░░░░░░░░░  28.5%
-🌃 Evening    261  ████░░░░░░░░░░  30.9%
-🌙 Night      275  █████░░░░░░░░░  32.5%
-```
- 
-</td>
-<td valign="top">
- 
-**📅 Most productive on Wednesday**
- 
-```text
-Monday        50  █░░░░░░░░░░░░░   5.9%
-Tuesday      156  ███░░░░░░░░░░░  18.4%
-Wednesday    281  █████░░░░░░░░░  33.2%
-Thursday     111  ██░░░░░░░░░░░░  13.1%
-Friday        15  ░░░░░░░░░░░░░░   1.8%
-Saturday     101  ██░░░░░░░░░░░░  11.9%
-Sunday       132  ██░░░░░░░░░░░░  15.6%
-```
- 
-</td>
-</tr>
-</table>
- 
-<p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
-<!-- commit-stats:end -->
- 
-<h2 align="center">⋆˚ On repeat ˚⋆</h2>
- 
-<p align="center">
-  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
-</p>
- 
-<h2 align="center">⋆˚ Say hi ˚⋆</h2>
- 
-<p align="center">
-  Found a bug or have an idea? Open an issue on the project. ₍^. .^₎⟆
-</p>
- 
-<p align="center">
-  <a href="https://github.com/sponsors/Meow-011"><img src="https://img.shields.io/badge/Sponsor-2e2640?style=for-the-badge&logo=githubsponsors&logoColor=f0abfc" alt="Sponsor Meow-011" /></a>
-  <!-- Add your own: replace YOUR_NAME, then move the line below out of this comment
-  <a href="https://discord.com/users/YOUR_ID"><img src="https://img.shields.io/badge/YOUR_NAME-2e2640?style=for-the-badge&logo=discord&logoColor=a78bfa" alt="Discord" /></a>
-  -->
-</p>
- 
+name: Commit stats
+
+# Reads Meow-011's public repositories and updates the commit-stats and workshop
+# sections of README.md, between their markers. Needs no extra tokens or accounts.
+
+on:
+  schedule:
+    - cron: "17 20 * * 0" # Mondays at 03:17 Bangkok time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Update README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, sys, urllib.error, urllib.request
+          from datetime import datetime, timedelta, timezone
+
+          API = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+          USER = os.environ["GH_USER"]
+          BANGKOK = timezone(timedelta(hours=7))
+
+          def get(path):
+              request = urllib.request.Request(
+                  API + path,
+                  headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                           "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+          def pages(path):
+              page = 1
+              while True:
+                  try:
+                      items = get(f"{path}&per_page=100&page={page}")
+                  except urllib.error.HTTPError as error:
+                      if error.code == 409:  # an empty repository
+                          return
+                      raise
+                  yield from items
+                  if len(items) < 100:
+                      return
+                  page += 1
+
+          hours, days, languages, releases = [0] * 4, [0] * 7, {}, []
+          for repo in pages(f"/users/{USER}/repos?type=owner"):
+              if repo["private"] or repo["fork"] or repo["name"].lower() == USER.lower():
+                  continue
+              for language, size in get(f"/repos/{repo['full_name']}/languages").items():
+                  languages[language] = languages.get(language, 0) + size
+              for release in get(f"/repos/{repo['full_name']}/releases?per_page=10"):
+                  if release["published_at"] and not release["draft"]:
+                      releases.append((release["published_at"], repo["name"], release["tag_name"]))
+              for item in pages(f"/repos/{repo['full_name']}/commits?author={USER}"):
+                  when = datetime.fromisoformat(
+                      item["commit"]["author"]["date"].replace("Z", "+00:00")).astimezone(BANGKOK)
+                  hours[when.hour // 6] += 1
+                  days[when.weekday()] += 1
+
+          total = sum(days)
+          if not total:
+              sys.exit("No commits found, so README.md was left alone.")
+
+          def rows(names, counts):
+              return "\n".join(
+                  f"{name}{count:>5}  {'█' * round(count / total * 14):░<14}{count / total:>7.1%}"
+                  for name, count in zip(names, counts))
+
+          hours = hours[1:] + hours[:1]  # start the day at 06:00
+          owl = sum(hours[2:]) > sum(hours[:2])
+          title = "I'm a night owl 🦉" if owl else "I'm an early bird 🐤"
+          names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+          best = names[days.index(max(days))]
+          times = rows(["🌞 Morning  ", "🌆 Daytime  ", "🌃 Evening  ", "🌙 Night    "], hours)
+          week = rows([f"{name:<11}" for name in names], days)
+
+          section = f"""<table align="center">
+          <tr>
+          <td valign="top">
+
+          **{title}**
+
+          ```text
+          {times}
+          ```
+
+          </td>
+          <td valign="top">
+
+          **📅 Most productive on {best}**
+
+          ```text
+          {week}
+          ```
+
+          </td>
+          </tr>
+          </table>
+
+          <p align="center"><sub>{total:,} commits in public repositories · Bangkok time</sub></p>"""
+
+          code = sum(languages.values())
+          top = sorted(languages.items(), key=lambda item: -item[1])[:5]
+          spoken = "\n".join(
+              f"{name[:12]:<13}{'█' * round(size / code * 18):░<18}{size / code:>7.1%}"
+              for name, size in top)
+          shipped = "\n".join(
+              f"{name[:14]:<15}{tag[:10]:<11}"
+              f"{datetime.fromisoformat(when.replace('Z', '+00:00')).astimezone(BANGKOK):%d %b %Y}"
+              for when, name, tag in sorted(releases, reverse=True)[:5])
+          workshop = f"""
+          **💬 Languages I build with**
+
+          ```text
+          {spoken or "Nothing here yet"}
+          ```
+
+          **🚀 Recently shipped**
+
+          ```text
+          {shipped or "Nothing here yet"}
+          ```
+          """
+
+          text = open("README.md", encoding="utf-8").read()
+          for marker, content in [("commit-stats", section), ("workshop", workshop)]:
+              text, found = re.subn(
+                  rf"(<!-- {marker}:start -->\n).*?(\n<!-- {marker}:end -->)",
+                  lambda match: match[1] + content + match[2], text, flags=re.S)
+              if found != 1:
+                  sys.exit(f"README.md needs one pair of {marker} markers.")
+          open("README.md", "w", encoding="utf-8").write(text)
+          PY
+
+      - name: Save the change
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update commit stats" -- README.md
+          git push
