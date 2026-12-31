@@ -20,7 +20,7 @@ meow-011@github
 🌱 Always tinkering with something new
 🤖 Gundam fan
 🎧 Powered by music
-🎮 Off duty: ZZZ, BH, WH40K, etc.
+🎮 Off duty: Gunpla, ZZZ, BH, WH40K, etc.
 🦉 Most of my commits happen after dark
 📅 Please don't ask me to code on Fridays
 ```
