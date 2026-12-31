@@ -1,16 +1,62 @@
-## Hi there 👋
-
-<!--
-**Meow-011/Meow-011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&lines=Meow-011's+page+%5E._.%5E;No+Gods+Or+Kings%2C+Only+Man" alt="Meow-011's page. No Gods Or Kings, Only Man" />
+</p>
+ 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Meow-011&color=a78bfa&style=for-the-badge" alt="Profile views" />
+</p>
+ 
+<table align="center">
+<tr>
+<td width="260">
+<img src="https://github.com/Meow-011.png" width="240" alt="Meow-011" />
+</td>
+<td>
+ 
+```text
+meow-011@github
+------------------------------------------
+🐾 Software developer
+🌱 Working on LOCKON EWAC and Syphra
+💫 Languages: Rust, TypeScript
+🧰 Desktop apps: Tauri, Svelte, React
+🔒 I make apps that need no account
+🌙 No Gods Or Kings, Only Man
+```
+ 
+</td>
+</tr>
+</table>
+ 
+<h2 align="center">⋆˚ Projects ˚⋆</h2>
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Meow-011/LOCKON-EWAC"><img src="https://raw.githubusercontent.com/Meow-011/LOCKON-EWAC/HEAD/img/for-readme/survey-live.png" alt="LOCKON EWAC showing a Wi-Fi survey on a map" /></a>
+<h3>📡 <a href="https://github.com/Meow-011/LOCKON-EWAC">LOCKON EWAC</a></h3>
+<p>Survey your own Wi-Fi and LAN, see what is exposed, and hand over a report that holds up.</p>
+<a href="https://github.com/Meow-011/LOCKON-EWAC/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/LOCKON-EWAC?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest LOCKON EWAC release" /></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Meow-011/Syphra"><img src="https://raw.githubusercontent.com/Meow-011/Syphra/HEAD/img/for-readme/main.png" alt="Syphra with a video ready to download and its queue" /></a>
+<h3>🎞️ <a href="https://github.com/Meow-011/Syphra">Syphra</a></h3>
+<p>Paste a link, see exactly what you'll get, and save the video or audio you have the right to keep.</p>
+<a href="https://github.com/Meow-011/Syphra/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/Syphra?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest Syphra release" /></a>
+</td>
+</tr>
+</table>
+ 
+<h2 align="center">⋆˚ Say hi ˚⋆</h2>
+ 
+<p align="center">
+  Found a bug or have an idea? Open an issue on the project. ₍^. .^₎⟆
+</p>
+ 
+<p align="center">
+  <a href="https://github.com/sponsors/Meow-011"><img src="https://img.shields.io/badge/Sponsor-2e2640?style=for-the-badge&logo=githubsponsors&logoColor=f0abfc" alt="Sponsor Meow-011" /></a>
+  <!-- Add your own: replace YOUR_NAME, then move the line below out of this comment
+  <a href="https://discord.com/users/YOUR_ID"><img src="https://img.shields.io/badge/YOUR_NAME-2e2640?style=for-the-badge&logo=discord&logoColor=a78bfa" alt="Discord" /></a>
+  -->
+</p>
+ 
