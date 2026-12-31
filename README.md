@@ -16,11 +16,11 @@
 ```text
 meow-011@github
 ------------------------------------------
-🐾 Software developer
-🌱 Working on LOCKON EWAC and Syphra
-💫 Languages: TypeScript, Python, Rust
-🧰 Desktop apps: Tauri, Svelte, React
-🔒 I make apps that need no account
+🐾 I build software, mostly whatever I like
+🎓 ATTS/COMMU74
+🤖 Gundam fan
+🎧 Powered by music
+🦉 Most of my commits happen after dark
 🌙 No Gods Or Kings, Only Man
 ```
  
@@ -47,7 +47,7 @@ meow-011@github
 </tr>
 </table>
  
-<h2 align="center">⋆˚ When I code ˚⋆</h2>
+<h2 align="center">⋆˚ In the workshop ˚⋆</h2>
  
 <!-- commit-stats:start -->
 <table align="center">
@@ -63,9 +63,6 @@ meow-011@github
 🌙 Night      275  █████░░░░░░░░░  32.5%
 ```
  
-</td>
-<td valign="top">
- 
 **📅 Most productive on Wednesday**
  
 ```text
@@ -79,22 +76,7 @@ Sunday       132  ██░░░░░░░░░░░░  15.6%
 ```
  
 </td>
-</tr>
-</table>
- 
-<p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
-<!-- commit-stats:end -->
- 
-<h2 align="center">⋆˚ On repeat & in the workshop ˚⋆</h2>
- 
-<table align="center">
-<tr>
-<td width="420">
-<a href="https://data-card-for-spotify.herokuapp.com/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
-</td>
 <td valign="top">
- 
-<!-- workshop:start -->
  
 **💬 Languages I build with**
  
@@ -114,24 +96,33 @@ Syphra         v1.3.1     31 Dec 2026
 LOCKON-EWAC    v2.1.3     30 Dec 2026
 Syphra         v1.3.0     29 Dec 2026
 Syphra         v1.2.0     28 Dec 2026
+Syphra         v1.1.0     27 Dec 2026
 ```
- 
-<!-- workshop:end -->
  
 </td>
 </tr>
 </table>
  
-<h2 align="center">⋆˚ Say hi ˚⋆</h2>
+<p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
+<!-- commit-stats:end -->
  
-<p align="center">
-  Found a bug or have an idea? Open an issue on the project. ₍^. .^₎⟆
-</p>
+<h2 align="center">⋆˚ On repeat & say hi ˚⋆</h2>
  
-<p align="center">
+<table align="center">
+<tr>
+<td width="420">
+<a href="https://data-card-for-spotify.herokuapp.com/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
+</td>
+<td width="400" align="center">
+<h3>₍^. .^₎⟆</h3>
+<p>Found a bug or have an idea?<br />Open an issue on the project.</p>
+<p>
   <a href="https://github.com/sponsors/Meow-011"><img src="https://img.shields.io/badge/Sponsor-2e2640?style=for-the-badge&logo=githubsponsors&logoColor=f0abfc" alt="Sponsor Meow-011" /></a>
   <!-- Add your own: replace YOUR_NAME, then move the line below out of this comment
   <a href="https://discord.com/users/YOUR_ID"><img src="https://img.shields.io/badge/YOUR_NAME-2e2640?style=for-the-badge&logo=discord&logoColor=a78bfa" alt="Discord" /></a>
   -->
 </p>
+</td>
+</tr>
+</table>
  
