@@ -9,7 +9,7 @@
 <table align="center">
 <tr>
 <td width="260">
-<img src="assets/readme.png" width="240" alt="Meow-011" />
+<img src="assets/readme.jpg" width="240" alt="Meow-011" />
 </td>
 <td>
  
@@ -126,4 +126,10 @@ Syphra         v1.1.0     27 Dec 2026
 </td>
 </tr>
 </table>
+ 
+<p align="center">
+  <sub>Thanks for stopping by 🐾</sub>
+  <br />
+  <img src="assets/footer.svg" width="100%" alt="" />
+</p>
  
