@@ -18,7 +18,6 @@ meow-011@github
 ------------------------------------------
 🐾 I build software, mostly whatever I like
 🌱 Always tinkering with something new
-🎓 ATTS
 🤖 Gundam fan
 🎧 Powered by music
 🎮 Off duty: ZZZ, BH, WH40K, etc.
