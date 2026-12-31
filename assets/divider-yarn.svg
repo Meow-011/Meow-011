@@ -3,7 +3,7 @@
 .o{transform-origin:250px 39px;animation:o 12s ease-in-out infinite alternate}@keyframes o{to{transform:rotate(1681deg)}}
 .th{transform-origin:196px 0;animation:th 12s ease-in-out infinite alternate}@keyframes th{from{transform:scaleX(.1)}to{transform:none}}
 .h{transform-box:fill-box;transform-origin:50% 100%;animation:hd 12s ease-in-out infinite alternate}@keyframes hd{from{transform:rotate(9deg)}60%,to{transform:none}}
-.t{transform-origin:138px 47px;animation:sw 1.8s ease-in-out infinite}@keyframes sw{50%{transform:rotate(14deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+.t{transform-origin:138px 47px;animation:sw 1.8s ease-in-out infinite}@keyframes sw{50%{transform:rotate(14deg)}}</style>
 <path d="M20 55H826" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 11" opacity=".5"/>
 <path class="th" d="M196 54H690" stroke="#f0abfc" stroke-width="2" fill="none"/>
 <path class="t" d="M140 48C122 50 118 36 124 30" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><path d="M134 54C132 38 146 32 164 32c14 0 20 8 20 22Z" fill="#c4b5fd"/><rect x="172" y="48" width="22" height="7" rx="3.500" fill="#c4b5fd"/>
