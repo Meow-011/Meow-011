@@ -85,13 +85,11 @@ Sunday       132  ██░░░░░░░░░░░░  15.6%
 <p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
 <!-- commit-stats:end -->
  
-<!-- SPOTIFY: replace both YOUR_SPOTIFY_ID, then delete this line and the matching "END SPOTIFY" line
 <h2 align="center">⋆˚ On repeat ˚⋆</h2>
  
 <p align="center">
-  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=YOUR_SPOTIFY_ID"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=YOUR_SPOTIFY_ID&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
+  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=312ryk2hpgaocu6jj24wkqwtonk4&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
 </p>
-END SPOTIFY -->
  
 <h2 align="center">⋆˚ Say hi ˚⋆</h2>
  
