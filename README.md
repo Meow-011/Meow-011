@@ -17,11 +17,13 @@
 meow-011@github
 ------------------------------------------
 🐾 I build software, mostly whatever I like
-🎓 ATTS/COMMU74
+🌱 Always tinkering with something new
+🎓 ATTS
 🤖 Gundam fan
 🎧 Powered by music
+🎮 Off duty: ZZZ, BH, WH40K, etc.
 🦉 Most of my commits happen after dark
-🌙 No Gods Or Kings, Only Man
+📅 Please don't ask me to code on Fridays
 ```
  
 </td>
