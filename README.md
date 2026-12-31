@@ -47,6 +47,52 @@ meow-011@github
 </tr>
 </table>
  
+<h2 align="center">⋆˚ When I code ˚⋆</h2>
+ 
+<!-- commit-stats:start -->
+<table align="center">
+<tr>
+<td valign="top">
+ 
+**I'm a night owl 🦉**
+ 
+```text
+🌞 Morning     69  █░░░░░░░░░░░░░   8.2%
+🌆 Daytime    241  ████░░░░░░░░░░  28.5%
+🌃 Evening    261  ████░░░░░░░░░░  30.9%
+🌙 Night      275  █████░░░░░░░░░  32.5%
+```
+ 
+</td>
+<td valign="top">
+ 
+**📅 Most productive on Wednesday**
+ 
+```text
+Monday        50  █░░░░░░░░░░░░░   5.9%
+Tuesday      156  ███░░░░░░░░░░░  18.4%
+Wednesday    281  █████░░░░░░░░░  33.2%
+Thursday     111  ██░░░░░░░░░░░░  13.1%
+Friday        15  ░░░░░░░░░░░░░░   1.8%
+Saturday     101  ██░░░░░░░░░░░░  11.9%
+Sunday       132  ██░░░░░░░░░░░░  15.6%
+```
+ 
+</td>
+</tr>
+</table>
+ 
+<p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
+<!-- commit-stats:end -->
+ 
+<!-- SPOTIFY: replace both YOUR_SPOTIFY_ID, then delete this line and the matching "END SPOTIFY" line
+<h2 align="center">⋆˚ On repeat ˚⋆</h2>
+ 
+<p align="center">
+  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=YOUR_SPOTIFY_ID"><img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=YOUR_SPOTIFY_ID&hide_title=1&hide_playing=1&hide_recents=1" width="400" alt="My top tracks and artists on Spotify" /></a>
+</p>
+END SPOTIFY -->
+ 
 <h2 align="center">⋆˚ Say hi ˚⋆</h2>
  
 <p align="center">
