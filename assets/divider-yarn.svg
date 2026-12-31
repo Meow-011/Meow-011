@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 64" role="img" aria-label="A cat watches a ball of yarn roll away">
+<style>.y{animation:r 12s ease-in-out infinite alternate}@keyframes r{to{transform:translateX(440px)}}
+.o{transform-origin:250px 39px;animation:o 12s ease-in-out infinite alternate}@keyframes o{to{transform:rotate(1681deg)}}
+.th{transform-origin:196px 0;animation:th 12s ease-in-out infinite alternate}@keyframes th{from{transform:scaleX(.1)}to{transform:none}}
+.h{transform-box:fill-box;transform-origin:50% 100%;animation:hd 12s ease-in-out infinite alternate}@keyframes hd{from{transform:rotate(9deg)}60%,to{transform:none}}
+.t{transform-origin:138px 47px;animation:sw 1.8s ease-in-out infinite}@keyframes sw{50%{transform:rotate(14deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M20 55H826" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 11" opacity=".5"/>
+<path class="th" d="M196 54H690" stroke="#f0abfc" stroke-width="2" fill="none"/>
+<path class="t" d="M140 48C122 50 118 36 124 30" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/><path d="M134 54C132 38 146 32 164 32c14 0 20 8 20 22Z" fill="#c4b5fd"/><rect x="172" y="48" width="22" height="7" rx="3.500" fill="#c4b5fd"/>
+<g class="h"><g transform="translate(160 14)"><path d="M0 0 6 4q7-2.500 14 0L26 0l1 12c0 8-6 11-14 11S-1 20-1 12Z" fill="#c4b5fd"/><circle cx="7.500" cy="11" r="1.800" fill="#2e2640"/><circle cx="18.500" cy="11" r="1.800" fill="#2e2640"/><path d="M11.500 14.500h3L13 16.500Z" fill="#2e2640"/></g></g>
+<g class="y"><g class="o"><circle cx="250" cy="39" r="15" fill="#e879f9"/><g fill="none" stroke="#fae8ff" stroke-width="1.600" stroke-linecap="round" opacity=".85"><path d="M237 34q13-9 25 0M236 41q14-8 28 0M239 48q11-7 22 0M246 25q-5 13 0 28"/></g></g></g>
+</svg>
