@@ -54,57 +54,57 @@ meow-011@github
 <table align="center">
 <tr>
 <td valign="top">
- 
+
 **I'm a night owl 🦉**
- 
+
 ```text
-🌞 Morning     69  █░░░░░░░░░░░░░   8.2%
-🌆 Daytime    241  ████░░░░░░░░░░  28.5%
-🌃 Evening    261  ████░░░░░░░░░░  30.9%
-🌙 Night      275  █████░░░░░░░░░  32.5%
+🌞 Morning     69  █░░░░░░░░░░░░░   8.1%
+🌆 Daytime    241  ████░░░░░░░░░░  28.2%
+🌃 Evening    271  ████░░░░░░░░░░  31.7%
+🌙 Night      275  ████░░░░░░░░░░  32.1%
 ```
- 
+
 **📅 Most productive on Wednesday**
- 
+
 ```text
-Monday        50  █░░░░░░░░░░░░░   5.9%
-Tuesday      156  ███░░░░░░░░░░░  18.4%
-Wednesday    281  █████░░░░░░░░░  33.2%
-Thursday     111  ██░░░░░░░░░░░░  13.1%
-Friday        15  ░░░░░░░░░░░░░░   1.8%
-Saturday     101  ██░░░░░░░░░░░░  11.9%
-Sunday       132  ██░░░░░░░░░░░░  15.6%
+Monday        50  █░░░░░░░░░░░░░   5.8%
+Tuesday      156  ███░░░░░░░░░░░  18.2%
+Wednesday    281  █████░░░░░░░░░  32.8%
+Thursday     111  ██░░░░░░░░░░░░  13.0%
+Friday        25  ░░░░░░░░░░░░░░   2.9%
+Saturday     101  ██░░░░░░░░░░░░  11.8%
+Sunday       132  ██░░░░░░░░░░░░  15.4%
 ```
- 
+
 </td>
 <td valign="top">
- 
+
 **💬 Languages I build with**
- 
+
 ```text
-TypeScript   ███████░░░░░░░░░░░  40.6%
-Python       █████░░░░░░░░░░░░░  25.3%
-JavaScript   ███░░░░░░░░░░░░░░░  17.8%
-Rust         ██░░░░░░░░░░░░░░░░  12.1%
+TypeScript   ███████░░░░░░░░░░░  41.2%
+Python       █████░░░░░░░░░░░░░  25.1%
+JavaScript   ███░░░░░░░░░░░░░░░  17.6%
+Rust         ██░░░░░░░░░░░░░░░░  12.0%
 Svelte       █░░░░░░░░░░░░░░░░░   3.3%
 ```
- 
+
 **🚀 Recently shipped**
- 
+
 ```text
 LOCKON-EWAC    v2.1.4     31 Dec 2026
 Syphra         v1.3.1     31 Dec 2026
 LOCKON-EWAC    v2.1.3     30 Dec 2026
 Syphra         v1.3.0     29 Dec 2026
 Syphra         v1.2.0     28 Dec 2026
-Syphra         v1.1.0     27 Dec 2026
+Syphra         v1.1.0     28 Dec 2026
 ```
- 
+
 </td>
 </tr>
 </table>
- 
-<p align="center"><sub>846 commits in public repositories · Bangkok time</sub></p>
+
+<p align="center"><sub>856 commits in public repositories · Bangkok time</sub></p>
 <!-- commit-stats:end -->
  
 <h2 align="center">⋆˚ On repeat & say hi ˚⋆</h2>
