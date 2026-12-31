@@ -29,6 +29,8 @@ meow-011@github
 </tr>
 </table>
  
+<p align="center"><img src="assets/divider-paws.svg" width="100%" alt="" /></p>
+ 
 <h2 align="center">⋆˚ Projects ˚⋆</h2>
  
 <table>
@@ -40,7 +42,7 @@ meow-011@github
 <a href="https://github.com/Meow-011/LOCKON-EWAC/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/LOCKON-EWAC?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest LOCKON EWAC release" /></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Meow-011/Syphra"><img src="https://raw.githubusercontent.com/Meow-011/Syphra/HEAD/img/for-readme/main.png" alt="Syphra with a video ready to download and its queue" /></a>
+<a href="https://github.com/Meow-011/Syphra"><img src="assets/syphra-demo.gif" alt="Syphra fetching a pasted link, then downloading the video" /></a>
 <h3>🎞️ <a href="https://github.com/Meow-011/Syphra">Syphra</a></h3>
 <p>Paste a link, see exactly what you'll get, and save the video or audio you have the right to keep.</p>
 <a href="https://github.com/Meow-011/Syphra/releases/latest"><img src="https://img.shields.io/github/v/release/Meow-011/Syphra?style=flat-square&color=a78bfa&labelColor=2e2640&label=download" alt="Download the latest Syphra release" /></a>
@@ -48,24 +50,26 @@ meow-011@github
 </tr>
 </table>
  
+<p align="center"><img src="assets/divider-yarn.svg" width="100%" alt="" /></p>
+ 
 <h2 align="center">⋆˚ In my workshop ˚⋆</h2>
  
 <!-- commit-stats:start -->
 <table align="center">
 <tr>
 <td valign="top">
-
+ 
 **I'm a night owl 🦉**
-
+ 
 ```text
 🌞 Morning     69  █░░░░░░░░░░░░░   8.1%
 🌆 Daytime    241  ████░░░░░░░░░░  28.2%
 🌃 Evening    271  ████░░░░░░░░░░  31.7%
 🌙 Night      275  ████░░░░░░░░░░  32.1%
 ```
-
+ 
 **📅 Most productive on Wednesday**
-
+ 
 ```text
 Monday        50  █░░░░░░░░░░░░░   5.8%
 Tuesday      156  ███░░░░░░░░░░░  18.2%
@@ -75,12 +79,12 @@ Friday        25  ░░░░░░░░░░░░░░   2.9%
 Saturday     101  ██░░░░░░░░░░░░  11.8%
 Sunday       132  ██░░░░░░░░░░░░  15.4%
 ```
-
+ 
 </td>
 <td valign="top">
-
+ 
 **💬 Languages I build with**
-
+ 
 ```text
 TypeScript   ███████░░░░░░░░░░░  41.2%
 Python       █████░░░░░░░░░░░░░  25.1%
@@ -88,9 +92,9 @@ JavaScript   ███░░░░░░░░░░░░░░░  17.6%
 Rust         ██░░░░░░░░░░░░░░░░  12.0%
 Svelte       █░░░░░░░░░░░░░░░░░   3.3%
 ```
-
+ 
 **🚀 Recently shipped**
-
+ 
 ```text
 LOCKON-EWAC    v2.1.4     31 Dec 2026
 Syphra         v1.3.1     31 Dec 2026
@@ -99,13 +103,15 @@ Syphra         v1.3.0     29 Dec 2026
 Syphra         v1.2.0     28 Dec 2026
 Syphra         v1.1.0     28 Dec 2026
 ```
-
+ 
 </td>
 </tr>
 </table>
-
+ 
 <p align="center"><sub>856 commits in public repositories · Bangkok time</sub></p>
 <!-- commit-stats:end -->
+ 
+<p align="center"><img src="assets/divider-music.svg" width="100%" alt="" /></p>
  
 <h2 align="center">⋆˚ On repeat & say hi ˚⋆</h2>
  
@@ -132,4 +138,5 @@ Syphra         v1.1.0     28 Dec 2026
   <br />
   <img src="assets/footer.svg" width="100%" alt="" />
 </p>
+ 
  
