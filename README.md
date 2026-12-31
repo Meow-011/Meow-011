@@ -9,7 +9,7 @@
 <table align="center">
 <tr>
 <td width="260">
-<img src="https://github.com/Meow-011.png" width="240" alt="Meow-011" />
+<img src="assets/readme.png" width="240" alt="Meow-011" />
 </td>
 <td>
  
