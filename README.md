@@ -29,8 +29,6 @@ meow-011@github
 </tr>
 </table>
  
-<p align="center"><img src="assets/divider-paws.svg" width="100%" alt="" /></p>
- 
 <h2 align="center">⋆˚ Projects ˚⋆</h2>
  
 <table>
