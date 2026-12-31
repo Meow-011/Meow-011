@@ -49,7 +49,7 @@ meow-011@github
 </tr>
 </table>
  
-<h2 align="center">⋆˚ In the workshop ˚⋆</h2>
+<h2 align="center">⋆˚ In my workshop ˚⋆</h2>
  
 <!-- commit-stats:start -->
 <table align="center">
